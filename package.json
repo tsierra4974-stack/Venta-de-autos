@@ -1,0 +1,15 @@
+{
+  "name": "autos-catalogo",
+  "version": "1.0.0",
+  "description": "AutoCatálogo: catálogo de autos con API REST (Node.js y Express). Proyecto final de Desarrollo Basado en Plataformas.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
