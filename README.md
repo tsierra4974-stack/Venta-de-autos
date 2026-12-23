@@ -9,9 +9,9 @@ Docente: Ing. Tatiana Zambrano, Ph.D · Periodo: septiembre 2026 – enero 2027
 
 | Apellidos y nombres | Usuario de GitHub |
 | --- | --- |
-| *(completar)* | *(completar)* |
-| *(completar)* | *(completar)* |
-| *(completar)* | *(completar)* |
+| Manrique Pinargote Ángel Giusseppe | angelmanrique059-oss |
+| Moreira Loor Erick Johan | emoreira1927-hue |
+| Sierra García Tito José | tsierra4974-stack |
 
 ## Requisitos
 
